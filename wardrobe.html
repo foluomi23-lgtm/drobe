@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html class="dark" lang="en"><head><title>My Wardrobe | DROBE</title><meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700;900&family=Inter:wght@300;400;500;600;700&family=DM+Mono:wght@300;400;500&display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+<script>tailwind.config={darkMode:"class",theme:{extend:{colors:{"primary-fixed":"#eaddff","surface-variant":"#353439","inverse-primary":"#6e3dd0","surface-bright":"#39393d","error":"#ffb4ab","on-secondary-fixed-variant":"#464559","secondary-fixed":"#e3e0f9","surface-dim":"#131317","on-secondary-container":"#b5b3ca","background":"#131317","surface-tint":"#d1bcff","on-primary-fixed-variant":"#561cb7","surface-container-low":"#1b1b1f","primary-container":"#a277ff","on-surface-variant":"#ccc3d6","surface-container-highest":"#353439","surface":"#131317","inverse-surface":"#e4e1e7","on-primary-container":"#35007f","tertiary":"#feba47","surface-container-high":"#2a292e","primary-fixed-dim":"#d1bcff","surface-container":"#1f1f23","outline":"#958e9f","on-secondary-fixed":"#1a1a2b","on-background":"#e4e1e7","primary":"#d1bcff","secondary":"#c7c4dc","outline-variant":"#4a4454","on-secondary":"#2f2f41","on-primary":"#3d0090","surface-container-lowest":"#0e0e12","on-surface":"#e4e1e7","secondary-container":"#464559","inverse-on-surface":"#303034","tertiary-container":"#c0850d","on-error":"#690005","error-container":"#93000a","on-primary-fixed":"#24005b"},fontFamily:{"headline":["Space Grotesk"],"body":["Inter"],"label":["Inter"],"mono":["DM Mono"]},borderRadius:{"DEFAULT":"0.25rem","lg":"0.5rem","xl":"0.75rem","2xl":"1.5rem","full":"9999px"}}}}</script>
+<style>.material-symbols-outlined{font-variation-settings:"FILL" 0,"wght" 400,"GRAD" 0,"opsz" 24;}.no-scrollbar::-webkit-scrollbar{display:none;}.no-scrollbar{-ms-overflow-style:none;scrollbar-width:none;}</style></head>
+<body class="bg-background text-on-background font-body" style="min-height:100dvh;padding-bottom:8rem;">
+<header class="bg-[#131317]/80 backdrop-blur-xl fixed top-0 left-0 right-0 z-50 flex justify-between items-center w-full px-6 py-4 shadow-[0_20px_40px_rgba(0,0,0,0.4)]">
+  <div class="flex flex-col">
+    <h1 class="font-headline font-black tracking-tighter text-2xl uppercase text-primary">DROBE</h1>
+    <span class="font-mono text-[10px] tracking-widest text-on-secondary-container uppercase opacity-80">128 items</span>
+  </div>
+  <div class="flex items-center gap-4">
+    <button class="text-on-surface-variant hover:text-primary transition-colors"><span class="material-symbols-outlined">search</span></button>
+    <div class="w-10 h-10 rounded-full bg-surface-container-high border border-outline-variant/15 overflow-hidden">
+      <img class="w-full h-full object-cover" src="https://images.unsplash.com/photo-1535713875002-d1d0cf377fde?w=100" alt="avatar"/>
+    </div>
+  </div>
+</header>
+<main class="pt-24 pb-32 px-6">
+  <section class="mb-10 -mx-6">
+    <div class="flex overflow-x-auto no-scrollbar gap-8 px-6 items-center" id="cat-tabs">
+      <button class="cat-tab whitespace-nowrap font-headline font-bold text-primary border-b-2 border-primary-container pb-2 transition-all" data-cat="all">All</button>
+      <button class="cat-tab whitespace-nowrap font-headline font-medium text-on-secondary-container hover:text-primary pb-2 transition-all" data-cat="tops">Tops</button>
+      <button class="cat-tab whitespace-nowrap font-headline font-medium text-on-secondary-container hover:text-primary pb-2 transition-all" data-cat="bottoms">Bottoms</button>
+      <button class="cat-tab whitespace-nowrap font-headline font-medium text-on-secondary-container hover:text-primary pb-2 transition-all" data-cat="shoes">Shoes</button>
+      <button class="cat-tab whitespace-nowrap font-headline font-medium text-on-secondary-container hover:text-primary pb-2 transition-all" data-cat="outerwear">Outerwear</button>
+      <button class="cat-tab whitespace-nowrap font-headline font-medium text-on-secondary-container hover:text-primary pb-2 transition-all" data-cat="accessories">Accessories</button>
+    </div>
+  </section>
+  <div style="display:grid;grid-template-columns:repeat(2,1fr);gap:1.5rem;" id="grid">
+    <div class="item-card bg-surface-container-low rounded-xl overflow-hidden shadow-xl flex flex-col cursor-pointer group" onclick="window.location.href='item-details.html'">
+      <div class="relative bg-white flex items-center justify-center p-4" style="aspect-ratio:3/4;">
+        <img class="w-full h-full object-contain" src="https://images.unsplash.com/photo-1551028719-00167b16eac5?w=300" alt="jacket"/>
+        <button class="absolute top-3 right-3 bg-black/5 hover:bg-black/10 p-2 rounded-full"><span class="material-symbols-outlined text-surface-container-lowest text-lg">favorite</span></button>
+      </div>
+      <div class="p-4 flex flex-col gap-2">
+        <span class="inline-block px-3 py-1 bg-secondary-container/30 text-on-secondary-container text-[10px] font-mono uppercase tracking-widest rounded-full self-start">Outerwear</span>
+        <h3 class="font-headline font-bold text-sm">ACNE STUDIOS</h3>
+      </div>
+    </div>
+    <div class="item-card bg-surface-container-low rounded-xl overflow-hidden shadow-xl flex flex-col cursor-pointer group" onclick="window.location.href='item-details.html'">
+      <div class="relative bg-white flex items-center justify-center p-4" style="aspect-ratio:3/4;">
+        <img class="w-full h-full object-contain" src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=300" alt="shoes"/>
+        <button class="absolute top-3 right-3 bg-black/5 hover:bg-black/10 p-2 rounded-full"><span class="material-symbols-outlined text-surface-container-lowest text-lg">favorite</span></button>
+      </div>
+      <div class="p-4 flex flex-col gap-2">
+        <span class="inline-block px-3 py-1 bg-secondary-container/30 text-on-secondary-container text-[10px] font-mono uppercase tracking-widest rounded-full self-start">Shoes</span>
+        <h3 class="font-headline font-bold text-sm">BALENCIAGA</h3>
+      </div>
+    </div>
+    <div class="item-card bg-surface-container-low rounded-xl overflow-hidden shadow-xl flex flex-col cursor-pointer group" onclick="window.location.href='item-details.html'">
+      <div class="relative bg-white flex items-center justify-center p-4" style="aspect-ratio:3/4;">
+        <img class="w-full h-full object-contain" src="https://images.unsplash.com/photo-1594938298603-c8148c4b4dbb?w=300" alt="pants"/>
+        <button class="absolute top-3 right-3 bg-black/5 hover:bg-black/10 p-2 rounded-full"><span class="material-symbols-outlined text-surface-container-lowest text-lg">favorite</span></button>
+      </div>
+      <div class="p-4 flex flex-col gap-2">
+        <span class="inline-block px-3 py-1 bg-secondary-container/30 text-on-secondary-container text-[10px] font-mono uppercase tracking-widest rounded-full self-start">Bottoms</span>
+        <h3 class="font-headline font-bold text-sm">JIL SANDER</h3>
+      </div>
+    </div>
+    <div class="item-card bg-surface-container-low rounded-xl overflow-hidden shadow-xl flex flex-col cursor-pointer group" onclick="window.location.href='item-details.html'">
+      <div class="relative bg-white flex items-center justify-center p-4" style="aspect-ratio:3/4;">
+        <img class="w-full h-full object-contain" src="https://images.unsplash.com/photo-1618354691373-d851c5c3a990?w=300" alt="tee"/>
+        <button class="absolute top-3 right-3 bg-black/5 hover:bg-black/10 p-2 rounded-full"><span class="material-symbols-outlined text-surface-container-lowest text-lg">favorite</span></button>
+      </div>
+      <div class="p-4 flex flex-col gap-2">
+        <span class="inline-block px-3 py-1 bg-secondary-container/30 text-on-secondary-container text-[10px] font-mono uppercase tracking-widest rounded-full self-start">Tops</span>
+        <h3 class="font-headline font-bold text-sm">OFF-WHITE</h3>
+      </div>
+    </div>
+  </div>
+</main>
+<nav class="fixed bottom-0 w-full z-50 flex justify-around items-center px-4 pb-8">
+<div class="bg-[#1b1b1f]/60 backdrop-blur-2xl fixed bottom-6 left-1/2 -translate-x-1/2 w-[90%] max-w-md rounded-[24px] overflow-hidden shadow-[0_20px_40px_rgba(0,0,0,0.6)] flex justify-around items-center px-2 py-2 border border-outline-variant/15">
+<button onclick="window.location.href='wardrobe.html'" class="flex flex-col items-center justify-center bg-[#9B6DFF]/20 text-[#9B6DFF] rounded-full p-3 active:scale-90 duration-200"><span class="material-symbols-outlined" style="font-variation-settings: &quot;FILL&quot; 1;">checkroom</span></button><button onclick="window.location.href='ai-match.html'" class="flex flex-col items-center justify-center text-[#9B99B0] rounded-full p-3 active:scale-90 duration-200"><span class="material-symbols-outlined" style="">shutter_speed</span></button><button onclick="window.location.href='outfit-builder.html'" class="flex flex-col items-center justify-center text-[#9B99B0] rounded-full p-3 active:scale-90 duration-200"><span class="material-symbols-outlined" style="">auto_awesome_motion</span></button><button onclick="window.location.href='settings.html'" class="flex flex-col items-center justify-center text-[#9B99B0] rounded-full p-3 active:scale-90 duration-200"><span class="material-symbols-outlined" style="">person</span></button>
+</div></nav>
+<button onclick="window.location.href='add-item.html'" class="fixed right-6 bottom-28 w-14 h-14 rounded-full bg-gradient-to-tr from-primary to-primary-container shadow-2xl flex items-center justify-center text-on-primary z-40 active:scale-90 transition-transform"><span class="material-symbols-outlined text-3xl">add</span></button>
+<script src="nav.js"></script>
+<script>
+document.querySelectorAll(".cat-tab").forEach(function(btn){
+  btn.addEventListener("click",function(){
+    document.querySelectorAll(".cat-tab").forEach(function(b){b.className="cat-tab whitespace-nowrap font-headline font-medium text-on-secondary-container hover:text-primary pb-2 transition-all";});
+    this.className="cat-tab whitespace-nowrap font-headline font-bold text-primary border-b-2 border-primary-container pb-2 transition-all";
+  });
+});
+</script>
+</body></html>

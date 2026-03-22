@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html class="dark" lang="en"><head><title>Settings | DROBE</title><meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700;900&family=Inter:wght@300;400;500;600;700&family=DM+Mono:wght@300;400;500&display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+<script>tailwind.config={darkMode:"class",theme:{extend:{colors:{"background":"#131317","surface-container-low":"#1b1b1f","surface-container":"#1f1f23","surface-container-high":"#2a292e","surface-container-highest":"#353439","surface-container-lowest":"#0e0e12","primary":"#d1bcff","primary-container":"#a277ff","on-primary":"#3d0090","on-primary-container":"#35007f","secondary":"#c7c4dc","secondary-container":"#464559","on-secondary-container":"#b5b3ca","tertiary":"#feba47","outline":"#958e9f","outline-variant":"#4a4454","on-background":"#e4e1e7","on-surface":"#e4e1e7","on-surface-variant":"#ccc3d6","surface":"#131317","error":"#ffb4ab"},fontFamily:{"headline":["Space Grotesk"],"body":["Inter"],"mono":["DM Mono"]},borderRadius:{"DEFAULT":"0.25rem","lg":"0.5rem","xl":"0.75rem","2xl":"1.5rem","full":"9999px"}}}}</script>
+<style>.material-symbols-outlined{font-variation-settings:"FILL" 0,"wght" 400,"GRAD" 0,"opsz" 24;}.no-scrollbar::-webkit-scrollbar,.hide-scrollbar::-webkit-scrollbar{display:none;}.no-scrollbar,.hide-scrollbar{-ms-overflow-style:none;scrollbar-width:none;}</style></head>
+<body class="bg-background text-on-background font-body" style="min-height:100dvh;padding-bottom:8rem;">
+<header class="fixed top-0 z-50 w-full flex justify-between items-center px-6 py-4 bg-[#131317]/80 backdrop-blur-xl shadow-[0_20px_40px_rgba(0,0,0,0.4)]">
+  <div class="flex items-center gap-4"><button onclick="history.back()" class="text-primary active:scale-90 transition-transform"><span class="material-symbols-outlined">arrow_back</span></button><h1 class="font-headline font-black tracking-tighter text-2xl uppercase text-primary">DROBE</h1></div>
+  <span class="material-symbols-outlined text-primary cursor-pointer">search</span>
+</header>
+<main class="pt-24 px-6 max-w-2xl mx-auto">
+  <section class="flex flex-col items-center mb-12 text-center">
+    <div class="relative mb-4"><img alt="User" class="w-24 h-24 rounded-full border-2 border-outline-variant/20 object-cover" src="https://images.unsplash.com/photo-1535713875002-d1d0cf377fde?w=200"/></div>
+    <h2 class="font-headline text-3xl font-bold tracking-tight mb-1">Alex Draper</h2>
+    <p class="font-mono text-[10px] uppercase tracking-widest text-secondary mb-6">CURATOR ID: #9921-X</p>
+    <button class="px-8 py-2.5 rounded-full bg-gradient-to-r from-primary to-primary-container text-on-primary font-bold text-sm tracking-wide active:scale-95 transition-transform">Edit Profile</button>
+  </section>
+  <div class="space-y-10">
+    <section>
+      <h3 class="font-mono text-[10px] uppercase tracking-[0.2em] text-outline mb-6 px-2">Preference</h3>
+      <div class="bg-surface-container-low rounded-3xl p-2 space-y-1">
+        <div class="p-6"><label class="block text-xs text-secondary uppercase tracking-wider mb-4">Style Affinity</label><div class="flex flex-wrap gap-2"><span class="px-4 py-2 rounded-full bg-primary/10 text-primary text-xs font-medium border border-primary/20">Minimalist</span><span class="px-4 py-2 rounded-full bg-surface-container-high text-on-surface-variant text-xs font-medium border border-outline-variant/15">Cyberpunk</span><span class="px-4 py-2 rounded-full bg-primary/10 text-primary text-xs font-medium border border-primary/20">Avant-Garde</span><button class="px-3 py-2 rounded-full bg-surface-container-highest text-on-surface-variant text-xs font-medium border border-outline-variant/15"><span class="material-symbols-outlined text-[14px]">add</span></button></div></div>
+        <div class="px-6 py-5 flex items-center justify-between hover:bg-surface-container transition-colors rounded-2xl group"><div class="flex items-center gap-4"><span class="material-symbols-outlined text-secondary">straighten</span><span class="text-sm font-medium">Size</span></div><div class="flex items-center gap-2"><span class="font-mono text-xs text-primary">EU 42 / M</span><span class="material-symbols-outlined text-outline text-lg">chevron_right</span></div></div>
+        <div class="px-6 py-5 flex items-center justify-between hover:bg-surface-container transition-colors rounded-2xl group"><div class="flex items-center gap-4"><span class="material-symbols-outlined text-secondary">payments</span><span class="text-sm font-medium">Currency</span></div><div class="flex items-center gap-2"><span class="font-mono text-xs text-secondary">CNY (¥)</span><span class="material-symbols-outlined text-outline text-lg">chevron_right</span></div></div>
+        <div class="px-6 py-5 flex items-center justify-between hover:bg-surface-container transition-colors rounded-2xl group"><div class="flex items-center gap-4"><span class="material-symbols-outlined text-secondary">translate</span><span class="text-sm font-medium">Language</span></div><div class="flex items-center gap-2"><span class="font-mono text-xs text-secondary">中文</span><span class="material-symbols-outlined text-outline text-lg">chevron_right</span></div></div>
+      </div>
+    </section>
+    <section>
+      <h3 class="font-mono text-[10px] uppercase tracking-[0.2em] text-outline mb-6 px-2">Notifications</h3>
+      <div class="bg-surface-container-low rounded-3xl p-2 space-y-1">
+        <div class="px-6 py-5 flex items-center justify-between hover:bg-surface-container transition-colors rounded-2xl"><div class="flex items-center gap-4"><span class="material-symbols-outlined text-secondary">timer_off</span><div><span class="text-sm font-medium block">Idle reminder</span><span class="text-[10px] text-outline">Notify when wardrobe unused</span></div></div><button class="relative inline-flex h-6 w-11 items-center rounded-full bg-primary-container" onclick="this.querySelector('span').style.transform=this.querySelector('span').style.transform?'':'translateX(1.5rem)'"><span class="inline-block h-4 w-4 translate-x-6 transform rounded-full bg-on-primary-container transition"></span></button></div>
+        <div class="px-6 py-5 flex items-center justify-between hover:bg-surface-container transition-colors rounded-2xl"><div class="flex items-center gap-4"><span class="material-symbols-outlined text-secondary">auto_awesome</span><div><span class="text-sm font-medium block">Outfit suggestions</span><span class="text-[10px] text-outline">Daily weather-based curation</span></div></div><button class="relative inline-flex h-6 w-11 items-center rounded-full bg-surface-container-highest"><span class="inline-block h-4 w-4 translate-x-1 transform rounded-full bg-outline transition"></span></button></div>
+      </div>
+    </section>
+    <section>
+      <h3 class="font-mono text-[10px] uppercase tracking-[0.2em] text-outline mb-6 px-2">Data</h3>
+      <div class="bg-surface-container-low rounded-3xl p-2 space-y-1">
+        <div class="px-6 py-5 flex items-center justify-between hover:bg-surface-container transition-colors rounded-2xl group"><div class="flex items-center gap-4"><span class="material-symbols-outlined text-secondary">file_export</span><span class="text-sm font-medium">Export</span></div><span class="material-symbols-outlined text-outline text-lg group-hover:translate-x-1 transition-transform">chevron_right</span></div>
+        <div class="px-6 py-5 flex items-center justify-between hover:bg-surface-container transition-colors rounded-2xl group"><div class="flex items-center gap-4"><span class="material-symbols-outlined text-secondary">mop</span><span class="text-sm font-medium">Clear Cache</span></div><span class="font-mono text-[10px] text-outline uppercase tracking-wider">124 MB</span></div>
+        <div class="px-6 py-5 flex items-center justify-between hover:bg-error/5 transition-colors rounded-2xl group"><div class="flex items-center gap-4"><span class="material-symbols-outlined text-error">delete_forever</span><span class="text-sm font-medium text-error">Delete Account</span></div><span class="material-symbols-outlined text-error/40 text-lg">chevron_right</span></div>
+      </div>
+    </section>
+    <section>
+      <h3 class="font-mono text-[10px] uppercase tracking-[0.2em] text-outline mb-6 px-2">About</h3>
+      <div class="bg-surface-container-low rounded-3xl p-2 space-y-1">
+        <div class="px-6 py-5 flex items-center justify-between hover:bg-surface-container transition-colors rounded-2xl"><div class="flex items-center gap-4"><span class="material-symbols-outlined text-secondary">info</span><span class="text-sm font-medium">Version</span></div><span class="font-mono text-xs text-secondary">2.4.0 (Obsidian)</span></div>
+        <div class="px-6 py-5 flex items-center justify-between hover:bg-surface-container transition-colors rounded-2xl"><div class="flex items-center gap-4"><span class="material-symbols-outlined text-secondary">gavel</span><span class="text-sm font-medium">Privacy</span></div><span class="material-symbols-outlined text-outline text-lg">open_in_new</span></div>
+        <div class="px-6 py-5 flex items-center justify-between hover:bg-surface-container transition-colors rounded-2xl"><div class="flex items-center gap-4"><span class="material-symbols-outlined text-secondary">chat_bubble</span><span class="text-sm font-medium">Feedback</span></div><span class="material-symbols-outlined text-outline text-lg">chevron_right</span></div>
+      </div>
+    </section>
+  </div>
+  <div class="mt-12 mb-16 text-center"><button onclick="window.location.href='onboarding.html'" class="text-outline hover:text-primary transition-colors font-mono text-[10px] uppercase tracking-widest py-4 w-full">Log out of session</button></div>
+</main>
+<nav class="fixed bottom-0 w-full z-50 px-4 pb-8"><div class="bg-[#1b1b1f]/60 backdrop-blur-2xl fixed bottom-6 left-1/2 -translate-x-1/2 w-[90%] max-w-md rounded-[24px] shadow-[0_20px_40px_rgba(0,0,0,0.6)] flex justify-around items-center px-2 py-2 border border-outline-variant/15"><button onclick="window.location.href='wardrobe.html'" class="flex flex-col items-center justify-center text-[#9B99B0] hover:bg-white/5 rounded-full p-3 active:scale-90 transition-all"><span class="material-symbols-outlined">checkroom</span></button><button onclick="window.location.href='ai-match.html'" class="flex flex-col items-center justify-center text-[#9B99B0] hover:bg-white/5 rounded-full p-3 active:scale-90 transition-all"><span class="material-symbols-outlined">shutter_speed</span></button><button onclick="window.location.href='outfit-builder.html'" class="flex flex-col items-center justify-center text-[#9B99B0] hover:bg-white/5 rounded-full p-3 active:scale-90 transition-all"><span class="material-symbols-outlined">auto_awesome_motion</span></button><button onclick="window.location.href='settings.html'" class="flex flex-col items-center justify-center bg-[#9B6DFF]/20 text-[#9B6DFF] rounded-full p-3 active:scale-90 transition-all"><span class="material-symbols-outlined">person</span></button></div></nav>
+<script src="nav.js"></script>
+</body></html>

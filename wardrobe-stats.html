@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html class="dark" lang="en"><head><title>Wardrobe Stats | DROBE</title><meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700;900&family=Inter:wght@300;400;500;600;700&family=DM+Mono:wght@300;400;500&display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+<script>tailwind.config={darkMode:"class",theme:{extend:{colors:{"background":"#131317","surface-container-low":"#1b1b1f","surface-container":"#1f1f23","surface-container-high":"#2a292e","surface-container-highest":"#353439","surface-container-lowest":"#0e0e12","primary":"#d1bcff","primary-container":"#a277ff","on-primary":"#3d0090","on-primary-container":"#35007f","secondary":"#c7c4dc","secondary-container":"#464559","on-secondary-container":"#b5b3ca","tertiary":"#feba47","outline":"#958e9f","outline-variant":"#4a4454","on-background":"#e4e1e7","on-surface":"#e4e1e7","on-surface-variant":"#ccc3d6","surface":"#131317","error":"#ffb4ab","error-container":"#93000a"},fontFamily:{"headline":["Space Grotesk"],"body":["Inter"],"label":["Inter"],"mono":["DM Mono"]},borderRadius:{"DEFAULT":"0.25rem","lg":"0.5rem","xl":"0.75rem","2xl":"1.5rem","full":"9999px"}}}}</script>
+<style>.material-symbols-outlined{font-variation-settings:"FILL" 0,"wght" 400,"GRAD" 0,"opsz" 24;}.no-scrollbar::-webkit-scrollbar,.hide-scrollbar::-webkit-scrollbar{display:none;}.no-scrollbar,.hide-scrollbar{-ms-overflow-style:none;scrollbar-width:none;}</style></head>
+<body class="bg-background text-on-background" style="min-height:100dvh;padding-bottom:8rem;">
+<header class="bg-[#131317]/80 backdrop-blur-xl fixed top-0 left-0 right-0 z-50 flex justify-between items-center w-full px-6 py-4 shadow-[0_20px_40px_rgba(0,0,0,0.4)]">
+  <div class="flex flex-col">
+    <h1 class="font-headline font-bold tracking-tight text-2xl text-primary">Wardrobe Stats</h1>
+    <p class="font-mono text-[10px] uppercase tracking-widest text-secondary">October 2024</p>
+  </div>
+  <div class="flex items-center gap-2 bg-surface-container-high p-1 rounded-full">
+    <button class="px-4 py-1.5 rounded-full text-[11px] font-mono bg-primary-container text-on-primary-container">MONTH</button>
+    <button class="px-4 py-1.5 rounded-full text-[11px] font-mono text-secondary hover:bg-white/5">QUARTER</button>
+    <button class="px-4 py-1.5 rounded-full text-[11px] font-mono text-secondary hover:bg-white/5">YEAR</button>
+  </div>
+</header>
+<main class="pt-24 px-6 max-w-5xl mx-auto space-y-12">
+  <section class="grid grid-cols-2 gap-4" style="margin-top:1rem;">
+    <div class="bg-surface-container-low p-6 rounded-2xl flex flex-col justify-between" style="aspect-ratio:1/1;">
+      <span class="text-secondary text-[10px] uppercase font-mono tracking-widest">Total Items</span>
+      <span class="text-3xl font-mono font-medium text-primary">128</span>
+    </div>
+    <div class="bg-surface-container-low p-6 rounded-2xl flex flex-col justify-between" style="aspect-ratio:1/1;">
+      <span class="text-secondary text-[10px] uppercase font-mono tracking-widest">Total Value</span>
+      <span class="text-3xl font-mono font-medium text-primary">¥12,400</span>
+    </div>
+    <div class="bg-surface-container-low p-6 rounded-2xl flex flex-col justify-between" style="aspect-ratio:1/1;">
+      <span class="text-secondary text-[10px] uppercase font-mono tracking-widest">Worn (Oct)</span>
+      <span class="text-3xl font-mono font-medium text-primary">34</span>
+    </div>
+    <div class="bg-surface-container-low p-6 rounded-2xl flex flex-col justify-between" style="aspect-ratio:1/1;">
+      <div class="flex items-center gap-1.5"><span class="text-secondary text-[10px] uppercase font-mono tracking-widest">Idle Rate</span><span class="w-1.5 h-1.5 rounded-full bg-tertiary"></span></div>
+      <span class="text-3xl font-mono font-medium text-tertiary">42%</span>
+    </div>
+  </section>
+  <section class="bg-surface-container-low p-8 rounded-2xl">
+    <h2 class="font-headline text-xl font-bold mb-8">Category Distribution</h2>
+    <div class="flex flex-col items-center gap-8">
+      <div class="relative w-48 h-48 flex items-center justify-center">
+        <svg class="w-full h-full" style="transform:rotate(-90deg);" viewBox="0 0 100 100">
+          <circle cx="50" cy="50" fill="transparent" r="40" stroke="#353439" stroke-width="8"/>
+          <circle cx="50" cy="50" fill="transparent" r="40" stroke="#d1bcff" stroke-dasharray="251.2" stroke-dashoffset="60" stroke-width="8"/>
+          <circle cx="50" cy="50" fill="transparent" r="40" stroke="#c7c4dc" stroke-dasharray="251.2" stroke-dashoffset="180" stroke-width="8"/>
+        </svg>
+        <div class="absolute inset-0 flex flex-col items-center justify-center"><span class="text-4xl font-mono font-bold">128</span><span class="text-[10px] uppercase font-mono tracking-widest text-secondary">ITEMS</span></div>
+      </div>
+      <div class="w-full space-y-4">
+        <div class="flex items-center justify-between"><div class="flex items-center gap-3"><span class="w-3 h-3 rounded-full bg-primary"></span><span class="text-sm font-medium">Outerwear</span></div><span class="font-mono text-secondary text-sm">45 items</span></div>
+        <div class="flex items-center justify-between"><div class="flex items-center gap-3"><span class="w-3 h-3 rounded-full bg-secondary"></span><span class="text-sm font-medium">Tops & Knitwear</span></div><span class="font-mono text-secondary text-sm">38 items</span></div>
+        <div class="flex items-center justify-between"><div class="flex items-center gap-3"><span class="w-3 h-3 rounded-full bg-surface-container-highest"></span><span class="text-sm font-medium">Bottoms</span></div><span class="font-mono text-secondary text-sm">22 items</span></div>
+        <div class="flex items-center justify-between"><div class="flex items-center gap-3"><span class="w-3 h-3 rounded-full bg-outline-variant"></span><span class="text-sm font-medium">Footwear</span></div><span class="font-mono text-secondary text-sm">23 items</span></div>
+      </div>
+    </div>
+  </section>
+  <section>
+    <h2 class="font-headline text-xl font-bold mb-6">Most Worn Pieces</h2>
+    <div class="space-y-6">
+      <div class="flex items-center gap-6">
+        <div class="w-16 h-16 rounded-xl overflow-hidden flex-shrink-0"><img class="w-full h-full object-cover" src="https://images.unsplash.com/photo-1551028719-00167b16eac5?w=200" alt=""/></div>
+        <div class="flex-1 space-y-2">
+          <div class="flex justify-between items-end"><div><h3 class="text-sm font-medium">Archival Wool Coat</h3><p class="text-[10px] uppercase font-mono text-secondary tracking-widest">Outerwear</p></div><span class="text-[11px] font-mono text-primary">12 Times</span></div>
+          <div class="h-1 w-full bg-surface-container-highest rounded-full overflow-hidden"><div class="h-full bg-primary rounded-full" style="width:85%;"></div></div>
+        </div>
+      </div>
+      <div class="flex items-center gap-6">
+        <div class="w-16 h-16 rounded-xl overflow-hidden flex-shrink-0"><img class="w-full h-full object-cover" src="https://images.unsplash.com/photo-1618354691373-d851c5c3a990?w=200" alt=""/></div>
+        <div class="flex-1 space-y-2">
+          <div class="flex justify-between items-end"><div><h3 class="text-sm font-medium">Heavyweight Tee</h3><p class="text-[10px] uppercase font-mono text-secondary tracking-widest">Tops</p></div><span class="text-[11px] font-mono text-secondary">9 Times</span></div>
+          <div class="h-1 w-full bg-surface-container-highest rounded-full overflow-hidden"><div class="h-full bg-outline rounded-full" style="width:65%;"></div></div>
+        </div>
+      </div>
+      <div class="flex items-center gap-6">
+        <div class="w-16 h-16 rounded-xl overflow-hidden flex-shrink-0"><img class="w-full h-full object-cover" src="https://images.unsplash.com/photo-1594938298603-c8148c4b4dbb?w=200" alt=""/></div>
+        <div class="flex-1 space-y-2">
+          <div class="flex justify-between items-end"><div><h3 class="text-sm font-medium">Selvedge Denim</h3><p class="text-[10px] uppercase font-mono text-secondary tracking-widest">Bottoms</p></div><span class="text-[11px] font-mono text-secondary">7 Times</span></div>
+          <div class="h-1 w-full bg-surface-container-highest rounded-full overflow-hidden"><div class="h-full bg-outline rounded-full" style="width:50%;"></div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section class="bg-[#1b1b1f] p-8 rounded-2xl relative overflow-hidden">
+    <div class="absolute top-0 left-0 w-1 h-full bg-tertiary"></div>
+    <div class="flex items-center justify-between mb-8">
+      <div class="flex items-center gap-3"><span class="material-symbols-outlined text-tertiary">warning</span><h2 class="font-headline text-xl font-bold">Idle Warning</h2></div>
+      <span class="font-mono text-[10px] bg-tertiary/10 text-tertiary px-3 py-1 rounded-full uppercase tracking-widest">Not worn &gt; 90 days</span>
+    </div>
+    <div class="space-y-4">
+      <div class="flex items-center justify-between bg-surface-container-high/40 p-4 rounded-xl">
+        <div class="flex items-center gap-4"><img class="w-12 h-12 rounded-lg object-cover" src="https://images.unsplash.com/photo-1578587018452-892bacefd3f2?w=200" alt=""/><div><h4 class="text-sm font-medium">Linen Summer Shirt</h4><p class="text-[10px] font-mono text-secondary">Last worn: June 12</p></div></div>
+        <div class="flex gap-2"><button class="px-4 py-2 rounded-full text-[10px] font-mono bg-surface-container-highest text-on-surface" onclick="window.location.href='outfit-builder.html'">STYLE</button><button class="px-4 py-2 rounded-full text-[10px] font-mono text-primary border border-primary/20" onclick="window.location.href='wishlist.html'">SELL</button></div>
+      </div>
+      <div class="flex items-center justify-between bg-surface-container-high/40 p-4 rounded-xl">
+        <div class="flex items-center gap-4"><img class="w-12 h-12 rounded-lg object-cover" src="https://images.unsplash.com/photo-1560343090-f0409e92791a?w=200" alt=""/><div><h4 class="text-sm font-medium">Cream Cable Knit</h4><p class="text-[10px] font-mono text-secondary">Last worn: Jan 04</p></div></div>
+        <div class="flex gap-2"><button class="px-4 py-2 rounded-full text-[10px] font-mono bg-surface-container-highest text-on-surface" onclick="window.location.href='outfit-builder.html'">STYLE</button><button class="px-4 py-2 rounded-full text-[10px] font-mono text-primary border border-primary/20" onclick="window.location.href='wishlist.html'">SELL</button></div>
+      </div>
+    </div>
+  </section>
+  <section class="bg-surface-container-low p-8 rounded-2xl">
+    <div class="flex justify-between items-center mb-12"><h2 class="font-headline text-xl font-bold">Wear Trend</h2><span class="text-[11px] font-mono text-primary">+12% vs last month</span></div>
+    <div class="h-48 w-full relative">
+      <svg class="w-full h-full overflow-visible" viewBox="0 0 1000 200">
+        <path d="M0,150 Q150,140 300,80 T600,100 T1000,40" fill="none" stroke="#d1bcff" stroke-width="2"/>
+        <circle cx="0" cy="150" fill="#d1bcff" r="4"/><circle cx="300" cy="80" fill="#d1bcff" r="4"/><circle cx="600" cy="100" fill="#d1bcff" r="4"/><circle cx="1000" cy="40" fill="#d1bcff" r="4"/>
+      </svg>
+      <div class="flex justify-between mt-6 px-1">
+        <span class="text-[10px] font-mono text-secondary">JUL</span><span class="text-[10px] font-mono text-secondary">AUG</span><span class="text-[10px] font-mono text-secondary">SEP</span><span class="text-[10px] font-mono text-secondary">OCT</span>
+      </div>
+    </div>
+  </section>
+</main>
+<nav class="fixed bottom-0 w-full z-50 px-4 pb-8"><div class="bg-[#1b1b1f]/60 backdrop-blur-2xl fixed bottom-6 left-1/2 -translate-x-1/2 w-[90%] max-w-md rounded-[24px] shadow-[0_20px_40px_rgba(0,0,0,0.6)] flex justify-around items-center px-2 py-2 border border-outline-variant/15"><button onclick="window.location.href='wardrobe.html'" class="flex flex-col items-center justify-center text-[#9B99B0] hover:bg-white/5 rounded-full p-3 active:scale-90 transition-all"><span class="material-symbols-outlined" style="">checkroom</span></button><button onclick="window.location.href='ai-match.html'" class="flex flex-col items-center justify-center text-[#9B99B0] hover:bg-white/5 rounded-full p-3 active:scale-90 transition-all"><span class="material-symbols-outlined" style="">shutter_speed</span></button><button onclick="window.location.href='outfit-builder.html'" class="flex flex-col items-center justify-center bg-[#9B6DFF]/20 text-[#9B6DFF] rounded-full p-3 active:scale-90 transition-all"><span class="material-symbols-outlined" style="font-variation-settings: &apos;FILL&apos; 1;">auto_awesome_motion</span></button><button onclick="window.location.href='settings.html'" class="flex flex-col items-center justify-center text-[#9B99B0] hover:bg-white/5 rounded-full p-3 active:scale-90 transition-all"><span class="material-symbols-outlined" style="">person</span></button></div></nav>
+<script src="nav.js"></script>
+</body></html>

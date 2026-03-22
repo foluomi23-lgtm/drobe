@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html class="dark" lang="en"><head><title>Wishlist | DROBE</title><meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700;900&family=Inter:wght@300;400;500;600;700&family=DM+Mono:wght@300;400;500&display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+<script>tailwind.config={darkMode:"class",theme:{extend:{colors:{"background":"#131317","surface-container-low":"#1b1b1f","surface-container":"#1f1f23","surface-container-high":"#2a292e","surface-container-highest":"#353439","surface-container-lowest":"#0e0e12","primary":"#d1bcff","primary-container":"#a277ff","on-primary":"#3d0090","on-primary-container":"#35007f","secondary":"#c7c4dc","secondary-container":"#464559","on-secondary-container":"#b5b3ca","tertiary":"#feba47","outline":"#958e9f","outline-variant":"#4a4454","on-background":"#e4e1e7","on-surface":"#e4e1e7","on-surface-variant":"#ccc3d6","surface":"#131317","error":"#ffb4ab"},fontFamily:{"headline":["Space Grotesk"],"body":["Inter"],"mono":["DM Mono"]},borderRadius:{"DEFAULT":"0.25rem","lg":"0.5rem","xl":"0.75rem","2xl":"1.5rem","full":"9999px"}}}}</script>
+<style>.material-symbols-outlined{font-variation-settings:"FILL" 0,"wght" 400,"GRAD" 0,"opsz" 24;}.no-scrollbar::-webkit-scrollbar,.hide-scrollbar::-webkit-scrollbar{display:none;}.no-scrollbar,.hide-scrollbar{-ms-overflow-style:none;scrollbar-width:none;}</style></head>
+<body class="bg-background text-on-background font-body" style="min-height:100dvh;padding-bottom:8rem;">
+<header class="sticky top-0 z-50 bg-[#131317]/80 backdrop-blur-xl flex justify-between items-center w-full px-6 py-4 shadow-[0_20px_40px_rgba(0,0,0,0.4)]">
+  <div class="flex items-center gap-4"><button onclick="history.back()" class="text-primary active:scale-90 transition-transform"><span class="material-symbols-outlined">arrow_back</span></button><h1 class="text-primary font-headline font-black tracking-tighter text-2xl uppercase">DROBE</h1></div>
+  <span class="material-symbols-outlined text-primary cursor-pointer">search</span>
+</header>
+<main class="max-w-2xl mx-auto px-6 py-8">
+  <section class="flex justify-between items-end mb-10">
+    <div><span class="font-mono text-[10px] uppercase tracking-[0.2em] text-secondary mb-1 block">Collection</span><h2 class="font-headline font-bold text-4xl tracking-tight">Wishlist</h2></div>
+    <span class="font-mono text-primary text-xl font-medium">¥3,240 total</span>
+  </section>
+  <nav class="flex space-x-2 mb-10 bg-surface-container-low p-1.5 rounded-full w-fit" id="wish-tabs">
+    <button class="wish-tab px-6 py-2 rounded-full text-sm font-medium bg-primary-container text-on-primary-container shadow-lg">All</button>
+    <button class="wish-tab px-6 py-2 rounded-full text-sm font-medium text-on-surface-variant hover:text-on-surface">To Buy</button>
+    <button class="wish-tab px-6 py-2 rounded-full text-sm font-medium text-on-surface-variant hover:text-on-surface">Bought</button>
+  </nav>
+  <div class="space-y-6">
+    <div class="flex items-center gap-5 p-4 bg-surface-container-low rounded-3xl hover:bg-surface-container-high transition-all">
+      <div class="w-24 h-24 flex-shrink-0 rounded-2xl overflow-hidden bg-surface-container"><img class="w-full h-full object-cover" src="https://images.unsplash.com/photo-1551028719-00167b16eac5?w=200" alt=""/></div>
+      <div class="flex-grow min-w-0"><h3 class="font-headline font-semibold text-lg truncate">Charcoal Wool Overcoat</h3><span class="text-xs font-mono text-secondary uppercase tracking-widest">Ssense • Premium</span><p class="text-[10px] text-outline mt-0.5">Added Oct 24, 2024</p></div>
+      <div class="flex flex-col items-end gap-3"><span class="font-mono font-medium">¥1,850</span><button onclick="window.location.href='shopping.html'" class="w-10 h-10 rounded-full bg-primary flex items-center justify-center text-on-primary shadow-lg active:scale-90"><span class="material-symbols-outlined text-xl">arrow_forward</span></button></div>
+    </div>
+    <div class="flex items-center gap-5 p-4 bg-surface-container-low rounded-3xl hover:bg-surface-container-high transition-all">
+      <div class="w-24 h-24 flex-shrink-0 rounded-2xl overflow-hidden bg-surface-container"><img class="w-full h-full object-cover" src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=200" alt=""/></div>
+      <div class="flex-grow min-w-0"><h3 class="font-headline font-semibold text-lg truncate">Silhouette Chelsea Boots</h3><span class="text-xs font-mono text-secondary uppercase tracking-widest">Farfetch • Footwear</span><p class="text-[10px] text-outline mt-0.5">Added Nov 02, 2024</p></div>
+      <div class="flex flex-col items-end gap-3"><span class="font-mono font-medium">¥890</span><button onclick="window.location.href='shopping.html'" class="w-10 h-10 rounded-full bg-primary flex items-center justify-center text-on-primary shadow-lg active:scale-90"><span class="material-symbols-outlined text-xl">arrow_forward</span></button></div>
+    </div>
+    <div class="flex items-center gap-5 p-4 bg-surface-container-lowest/40 opacity-60 rounded-3xl border border-outline-variant/10">
+      <div class="relative w-24 h-24 flex-shrink-0 rounded-2xl overflow-hidden bg-surface-container"><img class="w-full h-full object-cover grayscale" src="https://images.unsplash.com/photo-1618354691373-d851c5c3a990?w=200" alt=""/><div class="absolute inset-0 bg-black/40 flex items-center justify-center"><span class="bg-green-400 text-green-900 text-[8px] font-bold uppercase tracking-widest px-2 py-1 rounded-full">Purchased</span></div></div>
+      <div class="flex-grow min-w-0"><h3 class="font-headline font-semibold text-lg truncate">Heavyweight Essential Tee</h3><span class="text-xs font-mono text-secondary uppercase tracking-widest">Uniqlo U • Basic</span></div>
+      <div class="flex flex-col items-end gap-3"><span class="font-mono text-on-background/50 line-through">¥500</span><button onclick="window.location.href='wardrobe.html'" class="px-4 py-2 rounded-full bg-surface-container-highest text-primary text-[10px] font-bold uppercase tracking-wider active:scale-95">Add to Wardrobe</button></div>
+    </div>
+  </div>
+  <section class="mt-16 p-8 rounded-[32px] bg-surface-container-low border border-outline-variant/5">
+    <div class="flex justify-between items-center mb-6"><div class="flex items-center gap-2"><span class="material-symbols-outlined text-primary">account_balance_wallet</span><h4 class="font-headline font-medium text-lg">Seasonal Budget</h4></div><div class="font-mono text-sm"><span>¥680</span><span class="text-outline mx-1">/</span><span class="text-outline-variant">¥1,000</span></div></div>
+    <div class="relative w-full h-1.5 bg-surface-container-highest rounded-full overflow-hidden mb-4"><div class="absolute top-0 left-0 h-full bg-primary rounded-full" style="width:68%;box-shadow:0 0 12px rgba(209,188,255,0.4);"></div></div>
+    <div class="flex justify-between items-center"><p class="text-xs text-secondary font-medium">68% of budget consumed</p><button class="text-[10px] font-mono text-primary uppercase tracking-widest flex items-center gap-1">Manage <span class="material-symbols-outlined text-[14px]">chevron_right</span></button></div>
+  </section>
+</main>
+<nav class="fixed bottom-0 w-full z-50 px-4 pb-8"><div class="bg-[#1b1b1f]/60 backdrop-blur-2xl fixed bottom-6 left-1/2 -translate-x-1/2 w-[90%] max-w-md rounded-[24px] shadow-[0_20px_40px_rgba(0,0,0,0.6)] flex justify-around items-center px-2 py-2 border border-outline-variant/15"><button onclick="window.location.href='wardrobe.html'" class="flex flex-col items-center justify-center text-[#9B99B0] hover:bg-white/5 rounded-full p-3 active:scale-90 transition-all"><span class="material-symbols-outlined">checkroom</span></button><button onclick="window.location.href='ai-match.html'" class="flex flex-col items-center justify-center text-[#9B99B0] hover:bg-white/5 rounded-full p-3 active:scale-90 transition-all"><span class="material-symbols-outlined">shutter_speed</span></button><button onclick="window.location.href='outfit-builder.html'" class="flex flex-col items-center justify-center bg-[#9B6DFF]/20 text-[#9B6DFF] rounded-full p-3 active:scale-90 transition-all"><span class="material-symbols-outlined">auto_awesome_motion</span></button><button onclick="window.location.href='settings.html'" class="flex flex-col items-center justify-center text-[#9B99B0] hover:bg-white/5 rounded-full p-3 active:scale-90 transition-all"><span class="material-symbols-outlined">person</span></button></div></nav>
+<script src="nav.js"></script>
+<script>
+document.querySelectorAll(".wish-tab").forEach(function(btn){
+  btn.addEventListener("click",function(){
+    document.querySelectorAll(".wish-tab").forEach(function(b){b.className="wish-tab px-6 py-2 rounded-full text-sm font-medium text-on-surface-variant hover:text-on-surface";});
+    this.className="wish-tab px-6 py-2 rounded-full text-sm font-medium bg-primary-container text-on-primary-container shadow-lg";
+  });
+});
+</script>
+</body></html>
